@@ -1,0 +1,38 @@
+{
+  "patient_id": "P562826",
+  "admission_timestamp": "2026-04-01T00:01:53.237805",
+  "age": 95,
+  "num_previous_admissions": 1,
+  "length_of_stay": 15,
+  "num_diagnoses": 4,
+  "num_medications": 8,
+  "num_procedures": 7,
+  "emergency_admission": 0,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 52,
+  "social_support_score": 78,
+  "distance_from_hospital_km": 27.27066117599344,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H003",
+  "department": "Neurology",
+  "probability": 0.048933416693084666,
+  "risk_level": "LOW",
+  "confidence": 0.9510665833069153,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:53.241463",
+  "processing_timestamp": "2026-04-01T00:01:53.241463",
+  "status": "success"
+}

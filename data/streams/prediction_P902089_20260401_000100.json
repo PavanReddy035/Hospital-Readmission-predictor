@@ -1,0 +1,38 @@
+{
+  "patient_id": "P902089",
+  "admission_timestamp": "2026-04-01T00:01:00.369006",
+  "age": 67,
+  "num_previous_admissions": 3,
+  "length_of_stay": 12,
+  "num_diagnoses": 5,
+  "num_medications": 6,
+  "num_procedures": 1,
+  "emergency_admission": 1,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 38,
+  "social_support_score": 67,
+  "distance_from_hospital_km": 18.68241485411645,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H003",
+  "department": "Neurology",
+  "probability": 0.24178012428159942,
+  "risk_level": "LOW",
+  "confidence": 0.7582198757184005,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:00.373580",
+  "processing_timestamp": "2026-04-01T00:01:00.373580",
+  "status": "success"
+}

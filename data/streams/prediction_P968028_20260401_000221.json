@@ -1,0 +1,38 @@
+{
+  "patient_id": "P968028",
+  "admission_timestamp": "2026-04-01T00:02:21.333076",
+  "age": 33,
+  "num_previous_admissions": 3,
+  "length_of_stay": 4,
+  "num_diagnoses": 6,
+  "num_medications": 7,
+  "num_procedures": 2,
+  "emergency_admission": 0,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 0,
+  "kidney_disease": 1,
+  "copd": 0,
+  "medication_adherence_score": 88,
+  "social_support_score": 100,
+  "distance_from_hospital_km": 72.31220609880856,
+  "discharge_plan_complete": 0,
+  "hospital_id": "H001",
+  "department": "Cardiology",
+  "probability": 0.07538186678895042,
+  "risk_level": "LOW",
+  "confidence": 0.9246181332110496,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Arrange telehealth follow-ups to reduce travel burden"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:21.337699",
+  "processing_timestamp": "2026-04-01T00:02:21.337699",
+  "status": "success"
+}

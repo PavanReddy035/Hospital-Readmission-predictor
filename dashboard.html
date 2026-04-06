@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Readmission Intelligence Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=Crimson+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-primary: #0a0e27;
+            --bg-secondary: #141b3d;
+            --bg-card: #1a2347;
+            --accent-critical: #ff2e63;
+            --accent-high: #ff8a5b;
+            --accent-medium: #ffd23f;
+            --accent-low: #3bef8b;
+            --accent-primary: #00d9ff;
+            --text-primary: #e8f0f2;
+            --text-secondary: #9ca8b8;
+            --text-muted: #5a6a7f;
+            --border: rgba(0, 217, 255, 0.15);
+            --glow: rgba(0, 217, 255, 0.3);
+        }
+
+        body {
+            font-family: 'JetBrains Mono', monospace;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Animated background grid */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(0, 217, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 217, 255, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: gridMove 20s linear infinite;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        @keyframes gridMove {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 1800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--bg-secondary), var(--bg-card));
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 30px 40px;
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 0 40px rgba(0, 217, 255, 0.1);
+        }
+
+        header::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 300px;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(0, 217, 255, 0.05));
+            pointer-events: none;
+        }
+
+        h1 {
+            font-family: 'Crimson Pro', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--accent-primary), #00ffc8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+            animation: slideIn 0.8s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .subtitle {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .live-indicator {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 15px;
+            padding: 8px 16px;
+            background: rgba(59, 239, 139, 0.1);
+            border: 1px solid var(--accent-low);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .live-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--accent-low);
+            border-radius: 50%;
+            animation: pulse 2s ease-in-out infinite;
+            box-shadow: 0 0 10px var(--accent-low);
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.3); }
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 25px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        .stat-card:nth-child(1) { animation-delay: 0.1s; }
+        .stat-card:nth-child(2) { animation-delay: 0.2s; }
+        .stat-card:nth-child(3) { animation-delay: 0.3s; }
+        .stat-card:nth-child(4) { animation-delay: 0.4s; }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-primary);
+            box-shadow: 0 10px 40px rgba(0, 217, 255, 0.2);
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--accent-primary);
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .stat-value {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .stat-change {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 25px;
+            animation: fadeInUp 0.8s ease-out backwards;
+            animation-delay: 0.5s;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .card-title {
+            font-family: 'Crimson Pro', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .refresh-btn {
+            background: rgba(0, 217, 255, 0.1);
+            border: 1px solid var(--accent-primary);
+            color: var(--accent-primary);
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .refresh-btn:hover {
+            background: var(--accent-primary);
+            color: var(--bg-primary);
+            box-shadow: 0 0 20px var(--glow);
+        }
+
+        .patient-list {
+            max-height: 500px;
+            overflow-y: auto;
+        }
+
+        .patient-item {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 12px;
+            position: relative;
+            transition: all 0.3s ease;
+            animation: slideInRight 0.5s ease-out backwards;
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .patient-item:hover {
+            border-color: var(--accent-primary);
+            transform: translateX(-5px);
+        }
+
+        .patient-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+
+        .patient-id {
+            font-weight: 600;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+        }
+
+        .risk-badge {
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .risk-critical {
+            background: var(--accent-critical);
+            color: white;
+            box-shadow: 0 0 15px rgba(255, 46, 99, 0.4);
+        }
+
+        .risk-high {
+            background: var(--accent-high);
+            color: white;
+            box-shadow: 0 0 15px rgba(255, 138, 91, 0.4);
+        }
+
+        .risk-medium {
+            background: var(--accent-medium);
+            color: var(--bg-primary);
+            box-shadow: 0 0 15px rgba(255, 210, 63, 0.4);
+        }
+
+        .risk-low {
+            background: var(--accent-low);
+            color: var(--bg-primary);
+        }
+
+        .patient-details {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            margin-top: 10px;
+        }
+
+        .detail-item {
+            display: flex;
+            gap: 6px;
+        }
+
+        .detail-label {
+            color: var(--text-muted);
+        }
+
+        .chart-container {
+            position: relative;
+            height: 300px;
+            margin-top: 20px;
+        }
+
+        .recommendations {
+            grid-column: 1 / -1;
+        }
+
+        .rec-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .rec-item {
+            background: var(--bg-secondary);
+            border-left: 3px solid var(--accent-primary);
+            padding: 15px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            transition: all 0.3s ease;
+        }
+
+        .rec-item:hover {
+            background: rgba(0, 217, 255, 0.05);
+            transform: translateX(5px);
+        }
+
+        .timestamp {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            margin-top: 8px;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-secondary);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent-primary);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00ffc8;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-muted);
+        }
+
+        .loading::after {
+            content: '...';
+            animation: loading 1.5s steps(4) infinite;
+        }
+
+        @keyframes loading {
+            0%, 100% { content: '.'; }
+            33% { content: '..'; }
+            66% { content: '...'; }
+        }
+
+        @media (max-width: 1200px) {
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .rec-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Readmission Intelligence</h1>
+            <div class="subtitle">Predictive Analytics & Patient Recovery Dashboard</div>
+            <div class="live-indicator">
+                <div class="live-dot"></div>
+                <span>LIVE MONITORING ACTIVE</span>
+            </div>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">Total Patients</div>
+                <div class="stat-value" id="totalProcessed">0</div>
+                <div class="stat-change">Processed through pipeline</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Critical Risk</div>
+                <div class="stat-value" id="criticalCount" style="color: var(--accent-critical)">0</div>
+                <div class="stat-change">Requiring immediate intervention</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">High Risk</div>
+                <div class="stat-value" id="highRiskCount" style="color: var(--accent-high)">0</div>
+                <div class="stat-change">Enhanced monitoring needed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Processing Errors</div>
+                <div class="stat-value" id="errorCount" style="color: var(--text-muted)">0</div>
+                <div class="stat-change">Data validation failures</div>
+            </div>
+        </div>
+
+        <div class="dashboard-grid">
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Risk Distribution</h2>
+                    <button class="refresh-btn" onclick="loadDashboardData()">↻ Refresh</button>
+                </div>
+                <div class="chart-container">
+                    <canvas id="riskChart"></canvas>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Recent Predictions</h2>
+                </div>
+                <div class="patient-list" id="patientList">
+                    <div class="loading">Loading patient data</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="dashboard-grid">
+            <div class="card recommendations">
+                <div class="card-header">
+                    <h2 class="card-title">Top Intervention Recommendations</h2>
+                </div>
+                <div class="rec-list" id="recommendationsList">
+                    <div class="loading">Analyzing recommendations</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let riskChart = null;
+        let updateInterval = null;
+
+        // Initialize dashboard
+        document.addEventListener('DOMContentLoaded', function() {
+            loadDashboardData();
+            // Auto-refresh every 5 seconds
+            updateInterval = setInterval(loadDashboardData, 5000);
+        });
+
+        async function loadDashboardData() {
+            try {
+                const response = await fetch('data/streams/dashboard_data.json');
+                
+                if (!response.ok) {
+                    console.log('Dashboard data not yet available, using demo data...');
+                    loadDemoData();
+                    return;
+                }
+                
+                const data = await response.json();
+                updateDashboard(data);
+            } catch (error) {
+                console.log('Using demo data:', error.message);
+                loadDemoData();
+            }
+        }
+
+        function updateDashboard(data) {
+            // Update statistics
+            const stats = data.statistics || {};
+            document.getElementById('totalProcessed').textContent = stats.total_processed || 0;
+            document.getElementById('criticalCount').textContent = stats.total_critical || 0;
+            document.getElementById('highRiskCount').textContent = stats.total_high_risk || 0;
+            document.getElementById('errorCount').textContent = stats.processing_errors || 0;
+
+            // Update risk distribution chart
+            updateRiskChart(data.risk_distribution || {});
+
+            // Update recent predictions
+            updatePatientList(data.recent_predictions || []);
+
+            // Update recommendations
+            updateRecommendations(data.recent_predictions || []);
+        }
+
+        function updateRiskChart(riskDistribution) {
+            const ctx = document.getElementById('riskChart').getContext('2d');
+            
+            const chartData = {
+                labels: ['Low Risk', 'Medium Risk', 'High Risk', 'Critical'],
+                datasets: [{
+                    data: [
+                        riskDistribution.LOW || 0,
+                        riskDistribution.MEDIUM || 0,
+                        riskDistribution.HIGH || 0,
+                        riskDistribution.CRITICAL || 0
+                    ],
+                    backgroundColor: [
+                        'rgba(59, 239, 139, 0.8)',
+                        'rgba(255, 210, 63, 0.8)',
+                        'rgba(255, 138, 91, 0.8)',
+                        'rgba(255, 46, 99, 0.8)'
+                    ],
+                    borderColor: [
+                        'rgba(59, 239, 139, 1)',
+                        'rgba(255, 210, 63, 1)',
+                        'rgba(255, 138, 91, 1)',
+                        'rgba(255, 46, 99, 1)'
+                    ],
+                    borderWidth: 2
+                }]
+            };
+
+            if (riskChart) {
+                riskChart.data = chartData;
+                riskChart.update('none');
+            } else {
+                riskChart = new Chart(ctx, {
+                    type: 'doughnut',
+                    data: chartData,
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                position: 'bottom',
+                                labels: {
+                                    color: '#9ca8b8',
+                                    font: {
+                                        family: 'JetBrains Mono',
+                                        size: 11
+                                    },
+                                    padding: 15
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+        }
+
+        function updatePatientList(predictions) {
+            const container = document.getElementById('patientList');
+            
+            if (predictions.length === 0) {
+                container.innerHTML = '<div class="loading">No predictions yet</div>';
+                return;
+            }
+
+            const recentPredictions = predictions.slice(0, 10);
+            
+            container.innerHTML = recentPredictions.map((patient, index) => {
+                if (patient.status !== 'success') return '';
+                
+                const riskClass = `risk-${patient.risk_level.toLowerCase()}`;
+                const probability = (patient.probability * 100).toFixed(1);
+                
+                return `
+                    <div class="patient-item" style="animation-delay: ${index * 0.05}s">
+                        <div class="patient-header">
+                            <div class="patient-id">${patient.patient_id}</div>
+                            <div class="risk-badge ${riskClass}">${patient.risk_level}</div>
+                        </div>
+                        <div class="patient-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Probability:</span>
+                                <span>${probability}%</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Age:</span>
+                                <span>${patient.age}</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Department:</span>
+                                <span>${patient.department || 'N/A'}</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">LOS:</span>
+                                <span>${patient.length_of_stay} days</span>
+                            </div>
+                        </div>
+                        <div class="timestamp">${new Date(patient.prediction_timestamp).toLocaleString()}</div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function updateRecommendations(predictions) {
+            const container = document.getElementById('recommendationsList');
+            
+            // Collect all unique recommendations from high-risk patients
+            const recommendations = new Map();
+            
+            predictions
+                .filter(p => p.status === 'success' && (p.risk_level === 'HIGH' || p.risk_level === 'CRITICAL'))
+                .slice(0, 20)
+                .forEach(patient => {
+                    (patient.recommendations || []).forEach(rec => {
+                        recommendations.set(rec, (recommendations.get(rec) || 0) + 1);
+                    });
+                });
+
+            if (recommendations.size === 0) {
+                container.innerHTML = '<div class="loading">No high-risk patients yet</div>';
+                return;
+            }
+
+            // Sort by frequency and take top 6
+            const sortedRecs = Array.from(recommendations.entries())
+                .sort((a, b) => b[1] - a[1])
+                .slice(0, 6);
+
+            container.innerHTML = sortedRecs.map(([rec, count]) => `
+                <div class="rec-item">
+                    <strong>→</strong> ${rec}
+                    <div class="timestamp">${count} patient${count > 1 ? 's' : ''} affected</div>
+                </div>
+            `).join('');
+        }
+
+        function loadDemoData() {
+            // Demo data for when pipeline isn't running
+            const demoData = {
+                statistics: {
+                    total_processed: 247,
+                    total_high_risk: 42,
+                    total_critical: 18,
+                    processing_errors: 2
+                },
+                risk_distribution: {
+                    LOW: 142,
+                    MEDIUM: 45,
+                    HIGH: 42,
+                    CRITICAL: 18
+                },
+                recent_predictions: [
+                    {
+                        patient_id: 'P384729',
+                        risk_level: 'CRITICAL',
+                        probability: 0.87,
+                        age: 74,
+                        department: 'Cardiology',
+                        length_of_stay: 12,
+                        prediction_timestamp: new Date().toISOString(),
+                        recommendations: ['Schedule follow-up appointment within 7 days', 'Assign case manager for post-discharge care coordination'],
+                        status: 'success'
+                    },
+                    {
+                        patient_id: 'P847293',
+                        risk_level: 'HIGH',
+                        probability: 0.73,
+                        age: 68,
+                        department: 'Orthopedics',
+                        length_of_stay: 8,
+                        prediction_timestamp: new Date(Date.now() - 120000).toISOString(),
+                        recommendations: ['Implement medication adherence monitoring program'],
+                        status: 'success'
+                    },
+                    {
+                        patient_id: 'P194857',
+                        risk_level: 'MEDIUM',
+                        probability: 0.51,
+                        age: 55,
+                        department: 'General Medicine',
+                        length_of_stay: 5,
+                        prediction_timestamp: new Date(Date.now() - 240000).toISOString(),
+                        recommendations: [],
+                        status: 'success'
+                    }
+                ]
+            };
+            
+            updateDashboard(demoData);
+        }
+
+        // Cleanup on page unload
+        window.addEventListener('beforeunload', function() {
+            if (updateInterval) {
+                clearInterval(updateInterval);
+            }
+        });
+    </script>
+</body>
+</html>

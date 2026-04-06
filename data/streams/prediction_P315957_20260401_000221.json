@@ -1,0 +1,39 @@
+{
+  "patient_id": "P315957",
+  "admission_timestamp": "2026-04-01T00:02:21.293433",
+  "age": 41,
+  "num_previous_admissions": 1,
+  "length_of_stay": 3,
+  "num_diagnoses": 3,
+  "num_medications": 11,
+  "num_procedures": 2,
+  "emergency_admission": 0,
+  "diabetes": 1,
+  "hypertension": 1,
+  "heart_disease": 1,
+  "kidney_disease": 1,
+  "copd": 1,
+  "medication_adherence_score": 77,
+  "social_support_score": 66,
+  "distance_from_hospital_km": 1.3708906344298595,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H004",
+  "department": "Neurology",
+  "probability": 0.1174595415379864,
+  "risk_level": "LOW",
+  "confidence": 0.8825404584620136,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Schedule diabetes management consultation",
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:21.295902",
+  "processing_timestamp": "2026-04-01T00:02:21.295902",
+  "status": "success"
+}

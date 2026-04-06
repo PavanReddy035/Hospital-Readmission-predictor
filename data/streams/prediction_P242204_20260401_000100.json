@@ -1,0 +1,41 @@
+{
+  "patient_id": "P242204",
+  "admission_timestamp": "2026-04-01T00:01:00.251160",
+  "age": 71,
+  "num_previous_admissions": 4,
+  "length_of_stay": 7,
+  "num_diagnoses": 6,
+  "num_medications": 7,
+  "num_procedures": 2,
+  "emergency_admission": 1,
+  "diabetes": 1,
+  "hypertension": 1,
+  "heart_disease": 1,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 67,
+  "social_support_score": 20,
+  "distance_from_hospital_km": 43.29025364769219,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H003",
+  "department": "Orthopedics",
+  "probability": 0.47372071297023016,
+  "risk_level": "MEDIUM",
+  "confidence": 0.5262792870297699,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Connect patient with social services and support groups",
+    "Schedule diabetes management consultation",
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:00.254391",
+  "processing_timestamp": "2026-04-01T00:01:00.254391",
+  "status": "success"
+}

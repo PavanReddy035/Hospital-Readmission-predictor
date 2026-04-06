@@ -1,0 +1,41 @@
+{
+  "patient_id": "P566031",
+  "admission_timestamp": "2026-04-01T00:00:57.227209",
+  "age": 66,
+  "num_previous_admissions": 1,
+  "length_of_stay": 6,
+  "num_diagnoses": 3,
+  "num_medications": 10,
+  "num_procedures": 2,
+  "emergency_admission": 1,
+  "diabetes": 1,
+  "hypertension": 0,
+  "heart_disease": 1,
+  "kidney_disease": 1,
+  "copd": 0,
+  "medication_adherence_score": 45,
+  "social_support_score": 36,
+  "distance_from_hospital_km": 12.765073709771144,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H002",
+  "department": "Neurology",
+  "probability": 0.5952960907478404,
+  "risk_level": "MEDIUM",
+  "confidence": 0.5952960907478404,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Connect patient with social services and support groups",
+    "Schedule diabetes management consultation",
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:00:57.230532",
+  "processing_timestamp": "2026-04-01T00:00:57.230532",
+  "status": "success"
+}

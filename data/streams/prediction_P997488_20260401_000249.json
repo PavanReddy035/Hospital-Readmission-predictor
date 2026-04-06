@@ -1,0 +1,38 @@
+{
+  "patient_id": "P997488",
+  "admission_timestamp": "2026-04-01T00:02:49.771360",
+  "age": 82,
+  "num_previous_admissions": 1,
+  "length_of_stay": 10,
+  "num_diagnoses": 8,
+  "num_medications": 12,
+  "num_procedures": 5,
+  "emergency_admission": 0,
+  "diabetes": 0,
+  "hypertension": 1,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 95,
+  "social_support_score": 23,
+  "distance_from_hospital_km": 18.549129877047832,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H002",
+  "department": "Neurology",
+  "probability": 0.11890601474679618,
+  "risk_level": "LOW",
+  "confidence": 0.8810939852532038,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Connect patient with social services and support groups"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:49.775376",
+  "processing_timestamp": "2026-04-01T00:02:49.775376",
+  "status": "success"
+}

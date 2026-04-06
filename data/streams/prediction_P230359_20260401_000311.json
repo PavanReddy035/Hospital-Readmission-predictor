@@ -1,0 +1,38 @@
+{
+  "patient_id": "P230359",
+  "admission_timestamp": "2026-04-01T00:03:11.732694",
+  "age": 76,
+  "num_previous_admissions": 2,
+  "length_of_stay": 8,
+  "num_diagnoses": 2,
+  "num_medications": 13,
+  "num_procedures": 3,
+  "emergency_admission": 0,
+  "diabetes": 1,
+  "hypertension": 0,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 100,
+  "social_support_score": 84,
+  "distance_from_hospital_km": 33.51320150319614,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H002",
+  "department": "Emergency",
+  "probability": 0.10793399009368769,
+  "risk_level": "LOW",
+  "confidence": 0.8920660099063124,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Schedule diabetes management consultation"
+  ],
+  "prediction_timestamp": "2026-04-01T00:03:11.734906",
+  "processing_timestamp": "2026-04-01T00:03:11.734906",
+  "status": "success"
+}

@@ -1,0 +1,38 @@
+{
+  "patient_id": "P999009",
+  "admission_timestamp": "2026-04-01T00:01:34.565117",
+  "age": 71,
+  "num_previous_admissions": 1,
+  "length_of_stay": 8,
+  "num_diagnoses": 5,
+  "num_medications": 11,
+  "num_procedures": 3,
+  "emergency_admission": 1,
+  "diabetes": 0,
+  "hypertension": 1,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 61,
+  "social_support_score": 96,
+  "distance_from_hospital_km": 19.045845171387537,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H001",
+  "department": "Orthopedics",
+  "probability": 0.2622891198058305,
+  "risk_level": "LOW",
+  "confidence": 0.7377108801941695,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:34.567569",
+  "processing_timestamp": "2026-04-01T00:01:34.567569",
+  "status": "success"
+}

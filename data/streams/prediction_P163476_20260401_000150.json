@@ -1,0 +1,39 @@
+{
+  "patient_id": "P163476",
+  "admission_timestamp": "2026-04-01T00:01:50.158897",
+  "age": 54,
+  "num_previous_admissions": 1,
+  "length_of_stay": 8,
+  "num_diagnoses": 8,
+  "num_medications": 8,
+  "num_procedures": 4,
+  "emergency_admission": 1,
+  "diabetes": 1,
+  "hypertension": 1,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 96,
+  "social_support_score": 41,
+  "distance_from_hospital_km": 10.85116894657199,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H003",
+  "department": "Neurology",
+  "probability": 0.20916159072269178,
+  "risk_level": "LOW",
+  "confidence": 0.7908384092773082,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Connect patient with social services and support groups",
+    "Schedule diabetes management consultation"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:50.162674",
+  "processing_timestamp": "2026-04-01T00:01:50.162674",
+  "status": "success"
+}

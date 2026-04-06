@@ -1,0 +1,38 @@
+{
+  "patient_id": "P944208",
+  "admission_timestamp": "2026-04-01T00:01:15.771621",
+  "age": 65,
+  "num_previous_admissions": 3,
+  "length_of_stay": 12,
+  "num_diagnoses": 5,
+  "num_medications": 11,
+  "num_procedures": 2,
+  "emergency_admission": 0,
+  "diabetes": 0,
+  "hypertension": 1,
+  "heart_disease": 1,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 95,
+  "social_support_score": 63,
+  "distance_from_hospital_km": 2.066023878170281,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H004",
+  "department": "Cardiology",
+  "probability": 0.02349539296887496,
+  "risk_level": "LOW",
+  "confidence": 0.9765046070311251,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:15.774700",
+  "processing_timestamp": "2026-04-01T00:01:15.775923",
+  "status": "success"
+}

@@ -1,0 +1,39 @@
+{
+  "patient_id": "P826033",
+  "admission_timestamp": "2026-04-01T00:01:28.315274",
+  "age": 86,
+  "num_previous_admissions": 1,
+  "length_of_stay": 7,
+  "num_diagnoses": 4,
+  "num_medications": 14,
+  "num_procedures": 4,
+  "emergency_admission": 1,
+  "diabetes": 1,
+  "hypertension": 1,
+  "heart_disease": 0,
+  "kidney_disease": 1,
+  "copd": 0,
+  "medication_adherence_score": 56,
+  "social_support_score": 100,
+  "distance_from_hospital_km": 35.928864853582134,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H001",
+  "department": "Orthopedics",
+  "probability": 0.11487131042391518,
+  "risk_level": "LOW",
+  "confidence": 0.8851286895760848,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Schedule diabetes management consultation"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:28.318821",
+  "processing_timestamp": "2026-04-01T00:01:28.318821",
+  "status": "success"
+}

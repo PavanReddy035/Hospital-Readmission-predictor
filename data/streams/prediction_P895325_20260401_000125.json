@@ -1,0 +1,39 @@
+{
+  "patient_id": "P895325",
+  "admission_timestamp": "2026-04-01T00:01:25.252321",
+  "age": 61,
+  "num_previous_admissions": 0,
+  "length_of_stay": 6,
+  "num_diagnoses": 2,
+  "num_medications": 11,
+  "num_procedures": 4,
+  "emergency_admission": 0,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 1,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 86,
+  "social_support_score": 67,
+  "distance_from_hospital_km": 67.5590498685423,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H002",
+  "department": "Orthopedics",
+  "probability": 0.07895531539301118,
+  "risk_level": "LOW",
+  "confidence": 0.9210446846069889,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Arrange telehealth follow-ups to reduce travel burden",
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:25.255333",
+  "processing_timestamp": "2026-04-01T00:01:25.255333",
+  "status": "success"
+}

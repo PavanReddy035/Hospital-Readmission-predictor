@@ -1,0 +1,41 @@
+{
+  "patient_id": "P302085",
+  "admission_timestamp": "2026-04-01T00:00:26.682984",
+  "age": 92,
+  "num_previous_admissions": 4,
+  "length_of_stay": 12,
+  "num_diagnoses": 3,
+  "num_medications": 4,
+  "num_procedures": 2,
+  "emergency_admission": 1,
+  "diabetes": 1,
+  "hypertension": 1,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 64,
+  "social_support_score": 64,
+  "distance_from_hospital_km": 16.758833044897536,
+  "discharge_plan_complete": 0,
+  "hospital_id": "H004",
+  "department": "Orthopedics",
+  "probability": 0.6710594556287661,
+  "risk_level": "HIGH",
+  "confidence": 0.6710594556287661,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Schedule follow-up appointment within 7 days",
+    "Assign case manager for post-discharge care coordination",
+    "Implement medication adherence monitoring program",
+    "Schedule diabetes management consultation"
+  ],
+  "prediction_timestamp": "2026-04-01T00:00:26.687531",
+  "processing_timestamp": "2026-04-01T00:00:26.687531",
+  "status": "success"
+}

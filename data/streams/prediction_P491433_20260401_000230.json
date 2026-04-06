@@ -1,0 +1,39 @@
+{
+  "patient_id": "P491433",
+  "admission_timestamp": "2026-04-01T00:02:30.702446",
+  "age": 50,
+  "num_previous_admissions": 0,
+  "length_of_stay": 13,
+  "num_diagnoses": 8,
+  "num_medications": 8,
+  "num_procedures": 2,
+  "emergency_admission": 1,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 1,
+  "medication_adherence_score": 55,
+  "social_support_score": 64,
+  "distance_from_hospital_km": 52.71728709835993,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H003",
+  "department": "General Medicine",
+  "probability": 0.24469557550813828,
+  "risk_level": "LOW",
+  "confidence": 0.7553044244918617,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Arrange telehealth follow-ups to reduce travel burden"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:30.707199",
+  "processing_timestamp": "2026-04-01T00:02:30.707199",
+  "status": "success"
+}

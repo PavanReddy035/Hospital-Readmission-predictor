@@ -1,0 +1,38 @@
+{
+  "patient_id": "P980721",
+  "admission_timestamp": "2026-04-01T00:01:56.313778",
+  "age": 47,
+  "num_previous_admissions": 3,
+  "length_of_stay": 8,
+  "num_diagnoses": 4,
+  "num_medications": 6,
+  "num_procedures": 3,
+  "emergency_admission": 0,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 51,
+  "social_support_score": 85,
+  "distance_from_hospital_km": 35.44438210136401,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H001",
+  "department": "General Medicine",
+  "probability": 0.10996897229806496,
+  "risk_level": "LOW",
+  "confidence": 0.890031027701935,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:56.317207",
+  "processing_timestamp": "2026-04-01T00:01:56.317207",
+  "status": "success"
+}

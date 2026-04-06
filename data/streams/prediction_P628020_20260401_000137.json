@@ -1,0 +1,39 @@
+{
+  "patient_id": "P628020",
+  "admission_timestamp": "2026-04-01T00:01:37.724142",
+  "age": 52,
+  "num_previous_admissions": 2,
+  "length_of_stay": 4,
+  "num_diagnoses": 7,
+  "num_medications": 11,
+  "num_procedures": 3,
+  "emergency_admission": 0,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 0,
+  "kidney_disease": 1,
+  "copd": 0,
+  "medication_adherence_score": 90,
+  "social_support_score": 21,
+  "distance_from_hospital_km": 55.08003668415385,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H002",
+  "department": "Orthopedics",
+  "probability": 0.09218184002682969,
+  "risk_level": "LOW",
+  "confidence": 0.9078181599731703,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Arrange telehealth follow-ups to reduce travel burden",
+    "Connect patient with social services and support groups"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:37.726678",
+  "processing_timestamp": "2026-04-01T00:01:37.726678",
+  "status": "success"
+}

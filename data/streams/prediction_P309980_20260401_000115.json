@@ -1,0 +1,40 @@
+{
+  "patient_id": "P309980",
+  "admission_timestamp": "2026-04-01T00:01:15.741643",
+  "age": 56,
+  "num_previous_admissions": 2,
+  "length_of_stay": 2,
+  "num_diagnoses": 2,
+  "num_medications": 10,
+  "num_procedures": 4,
+  "emergency_admission": 0,
+  "diabetes": 1,
+  "hypertension": 1,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 53,
+  "social_support_score": 33,
+  "distance_from_hospital_km": 18.996436120299002,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H001",
+  "department": "Cardiology",
+  "probability": 0.18831122656269028,
+  "risk_level": "LOW",
+  "confidence": 0.8116887734373097,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Connect patient with social services and support groups",
+    "Schedule diabetes management consultation"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:15.745322",
+  "processing_timestamp": "2026-04-01T00:01:15.745322",
+  "status": "success"
+}

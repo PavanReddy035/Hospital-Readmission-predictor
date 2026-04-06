@@ -1,0 +1,39 @@
+{
+  "patient_id": "P983095",
+  "admission_timestamp": "2026-04-01T00:02:43.492121",
+  "age": 77,
+  "num_previous_admissions": 0,
+  "length_of_stay": 9,
+  "num_diagnoses": 9,
+  "num_medications": 11,
+  "num_procedures": 1,
+  "emergency_admission": 1,
+  "diabetes": 0,
+  "hypertension": 1,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 1,
+  "medication_adherence_score": 55,
+  "social_support_score": 43,
+  "distance_from_hospital_km": 16.113389050786274,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H003",
+  "department": "General Medicine",
+  "probability": 0.2631939423642245,
+  "risk_level": "LOW",
+  "confidence": 0.7368060576357756,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Connect patient with social services and support groups"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:43.495622",
+  "processing_timestamp": "2026-04-01T00:02:43.495622",
+  "status": "success"
+}

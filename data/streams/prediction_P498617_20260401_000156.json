@@ -1,0 +1,38 @@
+{
+  "patient_id": "P498617",
+  "admission_timestamp": "2026-04-01T00:01:56.353386",
+  "age": 69,
+  "num_previous_admissions": 2,
+  "length_of_stay": 11,
+  "num_diagnoses": 7,
+  "num_medications": 3,
+  "num_procedures": 4,
+  "emergency_admission": 0,
+  "diabetes": 0,
+  "hypertension": 1,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 1,
+  "medication_adherence_score": 99,
+  "social_support_score": 34,
+  "distance_from_hospital_km": 10.459556787413518,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H002",
+  "department": "General Medicine",
+  "probability": 0.22534205833280518,
+  "risk_level": "LOW",
+  "confidence": 0.7746579416671948,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Connect patient with social services and support groups"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:56.358030",
+  "processing_timestamp": "2026-04-01T00:01:56.358030",
+  "status": "success"
+}

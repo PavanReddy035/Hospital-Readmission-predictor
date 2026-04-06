@@ -1,0 +1,40 @@
+{
+  "patient_id": "P783366",
+  "admission_timestamp": "2026-04-01T00:02:37.007346",
+  "age": 51,
+  "num_previous_admissions": 2,
+  "length_of_stay": 12,
+  "num_diagnoses": 2,
+  "num_medications": 5,
+  "num_procedures": 2,
+  "emergency_admission": 0,
+  "diabetes": 1,
+  "hypertension": 0,
+  "heart_disease": 1,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 79,
+  "social_support_score": 26,
+  "distance_from_hospital_km": 13.688703513958167,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H003",
+  "department": "Emergency",
+  "probability": 0.050900238103358426,
+  "risk_level": "LOW",
+  "confidence": 0.9490997618966416,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Connect patient with social services and support groups",
+    "Schedule diabetes management consultation",
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:37.011581",
+  "processing_timestamp": "2026-04-01T00:02:37.011581",
+  "status": "success"
+}

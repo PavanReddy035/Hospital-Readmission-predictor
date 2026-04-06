@@ -1,0 +1,38 @@
+{
+  "patient_id": "P613656",
+  "admission_timestamp": "2026-04-01T00:02:15.089737",
+  "age": 65,
+  "num_previous_admissions": 4,
+  "length_of_stay": 15,
+  "num_diagnoses": 6,
+  "num_medications": 6,
+  "num_procedures": 2,
+  "emergency_admission": 1,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 1,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 92,
+  "social_support_score": 61,
+  "distance_from_hospital_km": 38.58814843987106,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H001",
+  "department": "Surgery",
+  "probability": 0.18891975450909537,
+  "risk_level": "LOW",
+  "confidence": 0.8110802454909046,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:15.094697",
+  "processing_timestamp": "2026-04-01T00:02:15.094697",
+  "status": "success"
+}

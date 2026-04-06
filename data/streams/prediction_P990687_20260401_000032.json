@@ -1,0 +1,39 @@
+{
+  "patient_id": "P990687",
+  "admission_timestamp": "2026-04-01T00:00:32.841147",
+  "age": 78,
+  "num_previous_admissions": 2,
+  "length_of_stay": 4,
+  "num_diagnoses": 2,
+  "num_medications": 9,
+  "num_procedures": 2,
+  "emergency_admission": 0,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 1,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 56,
+  "social_support_score": 56,
+  "distance_from_hospital_km": 24.2016734550352,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H001",
+  "department": "General Medicine",
+  "probability": 0.15239173080185112,
+  "risk_level": "LOW",
+  "confidence": 0.8476082691981489,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:00:32.844632",
+  "processing_timestamp": "2026-04-01T00:00:32.844632",
+  "status": "success"
+}

@@ -1,0 +1,41 @@
+{
+  "patient_id": "P201258",
+  "admission_timestamp": "2026-04-01T00:02:33.787102",
+  "age": 95,
+  "num_previous_admissions": 3,
+  "length_of_stay": 2,
+  "num_diagnoses": 7,
+  "num_medications": 3,
+  "num_procedures": 3,
+  "emergency_admission": 0,
+  "diabetes": 1,
+  "hypertension": 1,
+  "heart_disease": 1,
+  "kidney_disease": 0,
+  "copd": 1,
+  "medication_adherence_score": 61,
+  "social_support_score": 27,
+  "distance_from_hospital_km": 26.474261061887493,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H001",
+  "department": "Cardiology",
+  "probability": 0.4556354712795181,
+  "risk_level": "MEDIUM",
+  "confidence": 0.5443645287204819,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Connect patient with social services and support groups",
+    "Schedule diabetes management consultation",
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:33.791123",
+  "processing_timestamp": "2026-04-01T00:02:33.791123",
+  "status": "success"
+}

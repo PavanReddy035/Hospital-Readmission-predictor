@@ -1,0 +1,39 @@
+{
+  "patient_id": "P965159",
+  "admission_timestamp": "2026-04-01T00:02:46.732221",
+  "age": 65,
+  "num_previous_admissions": 3,
+  "length_of_stay": 4,
+  "num_diagnoses": 6,
+  "num_medications": 8,
+  "num_procedures": 1,
+  "emergency_admission": 0,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 1,
+  "kidney_disease": 1,
+  "copd": 0,
+  "medication_adherence_score": 72,
+  "social_support_score": 15,
+  "distance_from_hospital_km": 6.622680443506141,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H004",
+  "department": "General Medicine",
+  "probability": 0.1711136746066257,
+  "risk_level": "LOW",
+  "confidence": 0.8288863253933743,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Connect patient with social services and support groups",
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:46.736899",
+  "processing_timestamp": "2026-04-01T00:02:46.736899",
+  "status": "success"
+}

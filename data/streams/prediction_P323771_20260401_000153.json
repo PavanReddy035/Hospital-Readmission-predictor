@@ -1,0 +1,40 @@
+{
+  "patient_id": "P323771",
+  "admission_timestamp": "2026-04-01T00:01:53.201987",
+  "age": 61,
+  "num_previous_admissions": 5,
+  "length_of_stay": 4,
+  "num_diagnoses": 3,
+  "num_medications": 9,
+  "num_procedures": 1,
+  "emergency_admission": 1,
+  "diabetes": 0,
+  "hypertension": 1,
+  "heart_disease": 1,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 58,
+  "social_support_score": 45,
+  "distance_from_hospital_km": 48.90516505204724,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H001",
+  "department": "Surgery",
+  "probability": 0.18438532792456716,
+  "risk_level": "LOW",
+  "confidence": 0.8156146720754328,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Connect patient with social services and support groups",
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:53.205640",
+  "processing_timestamp": "2026-04-01T00:01:53.205640",
+  "status": "success"
+}

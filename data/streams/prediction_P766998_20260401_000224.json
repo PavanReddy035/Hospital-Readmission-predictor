@@ -1,0 +1,38 @@
+{
+  "patient_id": "P766998",
+  "admission_timestamp": "2026-04-01T00:02:24.453660",
+  "age": 48,
+  "num_previous_admissions": 0,
+  "length_of_stay": 8,
+  "num_diagnoses": 1,
+  "num_medications": 8,
+  "num_procedures": 0,
+  "emergency_admission": 1,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 100,
+  "social_support_score": 47,
+  "distance_from_hospital_km": 13.390705729335314,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H002",
+  "department": "Orthopedics",
+  "probability": 0.15492079849403728,
+  "risk_level": "LOW",
+  "confidence": 0.8450792015059627,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Connect patient with social services and support groups"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:24.457545",
+  "processing_timestamp": "2026-04-01T00:02:24.457545",
+  "status": "success"
+}

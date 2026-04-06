@@ -1,0 +1,38 @@
+{
+  "patient_id": "P469442",
+  "admission_timestamp": "2026-04-01T00:03:11.652506",
+  "age": 80,
+  "num_previous_admissions": 3,
+  "length_of_stay": 7,
+  "num_diagnoses": 11,
+  "num_medications": 6,
+  "num_procedures": 6,
+  "emergency_admission": 1,
+  "diabetes": 1,
+  "hypertension": 1,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 1,
+  "medication_adherence_score": 78,
+  "social_support_score": 71,
+  "distance_from_hospital_km": 24.57978094484048,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H003",
+  "department": "Emergency",
+  "probability": 0.10494309458768726,
+  "risk_level": "LOW",
+  "confidence": 0.8950569054123128,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Schedule diabetes management consultation"
+  ],
+  "prediction_timestamp": "2026-04-01T00:03:11.655820",
+  "processing_timestamp": "2026-04-01T00:03:11.655820",
+  "status": "success"
+}

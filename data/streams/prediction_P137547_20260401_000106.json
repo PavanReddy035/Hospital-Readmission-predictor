@@ -1,0 +1,38 @@
+{
+  "patient_id": "P137547",
+  "admission_timestamp": "2026-04-01T00:01:06.564869",
+  "age": 28,
+  "num_previous_admissions": 1,
+  "length_of_stay": 6,
+  "num_diagnoses": 0,
+  "num_medications": 7,
+  "num_procedures": 3,
+  "emergency_admission": 0,
+  "diabetes": 0,
+  "hypertension": 1,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 64,
+  "social_support_score": 63,
+  "distance_from_hospital_km": 38.96395005292223,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H003",
+  "department": "Surgery",
+  "probability": 0.22654844883200276,
+  "risk_level": "LOW",
+  "confidence": 0.7734515511679972,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:06.567289",
+  "processing_timestamp": "2026-04-01T00:01:06.567289",
+  "status": "success"
+}

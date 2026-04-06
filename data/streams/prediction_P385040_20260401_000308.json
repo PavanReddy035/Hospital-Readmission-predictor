@@ -1,0 +1,40 @@
+{
+  "patient_id": "P385040",
+  "admission_timestamp": "2026-04-01T00:03:08.525996",
+  "age": 87,
+  "num_previous_admissions": 0,
+  "length_of_stay": 10,
+  "num_diagnoses": 5,
+  "num_medications": 10,
+  "num_procedures": 7,
+  "emergency_admission": 1,
+  "diabetes": 1,
+  "hypertension": 1,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 1,
+  "medication_adherence_score": 63,
+  "social_support_score": 48,
+  "distance_from_hospital_km": 31.77739898680626,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H001",
+  "department": "Surgery",
+  "probability": 0.4916843957444015,
+  "risk_level": "MEDIUM",
+  "confidence": 0.5083156042555985,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Connect patient with social services and support groups",
+    "Schedule diabetes management consultation"
+  ],
+  "prediction_timestamp": "2026-04-01T00:03:08.531087",
+  "processing_timestamp": "2026-04-01T00:03:08.531087",
+  "status": "success"
+}

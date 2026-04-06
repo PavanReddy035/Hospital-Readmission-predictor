@@ -1,0 +1,38 @@
+{
+  "patient_id": "P417364",
+  "admission_timestamp": "2026-04-01T00:03:02.193187",
+  "age": 65,
+  "num_previous_admissions": 2,
+  "length_of_stay": 2,
+  "num_diagnoses": 4,
+  "num_medications": 8,
+  "num_procedures": 6,
+  "emergency_admission": 1,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 68,
+  "social_support_score": 72,
+  "distance_from_hospital_km": 16.704097732268895,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H002",
+  "department": "Emergency",
+  "probability": 0.05097697978593564,
+  "risk_level": "LOW",
+  "confidence": 0.9490230202140644,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program"
+  ],
+  "prediction_timestamp": "2026-04-01T00:03:02.199005",
+  "processing_timestamp": "2026-04-01T00:03:02.199005",
+  "status": "success"
+}

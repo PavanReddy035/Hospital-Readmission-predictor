@@ -1,0 +1,41 @@
+{
+  "patient_id": "P581238",
+  "admission_timestamp": "2026-04-01T00:01:06.538095",
+  "age": 47,
+  "num_previous_admissions": 1,
+  "length_of_stay": 9,
+  "num_diagnoses": 3,
+  "num_medications": 1,
+  "num_procedures": 0,
+  "emergency_admission": 1,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 1,
+  "kidney_disease": 1,
+  "copd": 0,
+  "medication_adherence_score": 63,
+  "social_support_score": 56,
+  "distance_from_hospital_km": 8.440487506705795,
+  "discharge_plan_complete": 0,
+  "hospital_id": "H002",
+  "department": "Emergency",
+  "probability": 0.7376066517699635,
+  "risk_level": "HIGH",
+  "confidence": 0.7376066517699635,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Schedule follow-up appointment within 7 days",
+    "Assign case manager for post-discharge care coordination",
+    "Implement medication adherence monitoring program",
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:06.541102",
+  "processing_timestamp": "2026-04-01T00:01:06.541102",
+  "status": "success"
+}

@@ -1,0 +1,39 @@
+{
+  "patient_id": "P602721",
+  "admission_timestamp": "2026-04-01T00:02:46.614965",
+  "age": 76,
+  "num_previous_admissions": 3,
+  "length_of_stay": 3,
+  "num_diagnoses": 1,
+  "num_medications": 10,
+  "num_procedures": 4,
+  "emergency_admission": 1,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 1,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 55,
+  "social_support_score": 100,
+  "distance_from_hospital_km": 8.547763101622573,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H002",
+  "department": "Orthopedics",
+  "probability": 0.18837571577900036,
+  "risk_level": "LOW",
+  "confidence": 0.8116242842209996,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:46.618500",
+  "processing_timestamp": "2026-04-01T00:02:46.618500",
+  "status": "success"
+}

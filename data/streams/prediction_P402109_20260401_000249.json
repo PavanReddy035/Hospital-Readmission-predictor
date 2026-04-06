@@ -1,0 +1,38 @@
+{
+  "patient_id": "P402109",
+  "admission_timestamp": "2026-04-01T00:02:49.812347",
+  "age": 77,
+  "num_previous_admissions": 2,
+  "length_of_stay": 5,
+  "num_diagnoses": 4,
+  "num_medications": 7,
+  "num_procedures": 4,
+  "emergency_admission": 0,
+  "diabetes": 1,
+  "hypertension": 0,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 100,
+  "social_support_score": 100,
+  "distance_from_hospital_km": 14.340956869332814,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H001",
+  "department": "Cardiology",
+  "probability": 0.1802956883434163,
+  "risk_level": "LOW",
+  "confidence": 0.8197043116565836,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Schedule diabetes management consultation"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:49.818183",
+  "processing_timestamp": "2026-04-01T00:02:49.818183",
+  "status": "success"
+}

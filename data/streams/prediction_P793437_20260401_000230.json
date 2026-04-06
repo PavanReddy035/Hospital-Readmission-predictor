@@ -1,0 +1,39 @@
+{
+  "patient_id": "P793437",
+  "admission_timestamp": "2026-04-01T00:02:30.662113",
+  "age": 76,
+  "num_previous_admissions": 2,
+  "length_of_stay": 19,
+  "num_diagnoses": 2,
+  "num_medications": 8,
+  "num_procedures": 1,
+  "emergency_admission": 0,
+  "diabetes": 1,
+  "hypertension": 0,
+  "heart_disease": 1,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 90,
+  "social_support_score": 53,
+  "distance_from_hospital_km": 11.446346788120596,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H001",
+  "department": "Surgery",
+  "probability": 0.1484005716307176,
+  "risk_level": "LOW",
+  "confidence": 0.8515994283692824,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Schedule diabetes management consultation",
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:30.665500",
+  "processing_timestamp": "2026-04-01T00:02:30.665500",
+  "status": "success"
+}

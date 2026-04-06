@@ -1,0 +1,39 @@
+{
+  "patient_id": "P399879",
+  "admission_timestamp": "2026-04-01T00:03:08.566779",
+  "age": 76,
+  "num_previous_admissions": 2,
+  "length_of_stay": 9,
+  "num_diagnoses": 6,
+  "num_medications": 11,
+  "num_procedures": 2,
+  "emergency_admission": 0,
+  "diabetes": 1,
+  "hypertension": 1,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 1,
+  "medication_adherence_score": 64,
+  "social_support_score": 65,
+  "distance_from_hospital_km": 5.99093044470264,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H002",
+  "department": "Emergency",
+  "probability": 0.2552889263530178,
+  "risk_level": "LOW",
+  "confidence": 0.7447110736469822,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Schedule diabetes management consultation"
+  ],
+  "prediction_timestamp": "2026-04-01T00:03:08.569853",
+  "processing_timestamp": "2026-04-01T00:03:08.569853",
+  "status": "success"
+}

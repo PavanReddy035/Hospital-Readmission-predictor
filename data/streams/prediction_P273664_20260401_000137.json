@@ -1,0 +1,38 @@
+{
+  "patient_id": "P273664",
+  "admission_timestamp": "2026-04-01T00:01:37.758441",
+  "age": 66,
+  "num_previous_admissions": 1,
+  "length_of_stay": 3,
+  "num_diagnoses": 7,
+  "num_medications": 5,
+  "num_procedures": 3,
+  "emergency_admission": 0,
+  "diabetes": 1,
+  "hypertension": 0,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 80,
+  "social_support_score": 86,
+  "distance_from_hospital_km": 11.472928344679785,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H003",
+  "department": "General Medicine",
+  "probability": 0.14366602691630695,
+  "risk_level": "LOW",
+  "confidence": 0.8563339730836931,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Schedule diabetes management consultation"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:37.761468",
+  "processing_timestamp": "2026-04-01T00:01:37.761468",
+  "status": "success"
+}

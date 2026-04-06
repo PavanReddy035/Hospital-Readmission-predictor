@@ -1,0 +1,39 @@
+{
+  "patient_id": "P264259",
+  "admission_timestamp": "2026-04-01T00:02:52.983751",
+  "age": 56,
+  "num_previous_admissions": 2,
+  "length_of_stay": 8,
+  "num_diagnoses": 4,
+  "num_medications": 7,
+  "num_procedures": 4,
+  "emergency_admission": 0,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 1,
+  "medication_adherence_score": 61,
+  "social_support_score": 39,
+  "distance_from_hospital_km": 30.951656542306974,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H001",
+  "department": "Cardiology",
+  "probability": 0.1516713548545736,
+  "risk_level": "LOW",
+  "confidence": 0.8483286451454264,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Connect patient with social services and support groups"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:52.987477",
+  "processing_timestamp": "2026-04-01T00:02:52.987477",
+  "status": "success"
+}

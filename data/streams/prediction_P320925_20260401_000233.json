@@ -1,0 +1,39 @@
+{
+  "patient_id": "P320925",
+  "admission_timestamp": "2026-04-01T00:02:33.915165",
+  "age": 86,
+  "num_previous_admissions": 0,
+  "length_of_stay": 2,
+  "num_diagnoses": 5,
+  "num_medications": 14,
+  "num_procedures": 3,
+  "emergency_admission": 0,
+  "diabetes": 0,
+  "hypertension": 1,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 61,
+  "social_support_score": 74,
+  "distance_from_hospital_km": 56.97174982423996,
+  "discharge_plan_complete": 0,
+  "hospital_id": "H003",
+  "department": "General Medicine",
+  "probability": 0.06581424670468479,
+  "risk_level": "LOW",
+  "confidence": 0.9341857532953152,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Arrange telehealth follow-ups to reduce travel burden"
+  ],
+  "prediction_timestamp": "2026-04-01T00:02:33.920053",
+  "processing_timestamp": "2026-04-01T00:02:33.920053",
+  "status": "success"
+}

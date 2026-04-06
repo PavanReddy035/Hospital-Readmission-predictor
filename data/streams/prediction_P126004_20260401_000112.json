@@ -1,0 +1,39 @@
+{
+  "patient_id": "P126004",
+  "admission_timestamp": "2026-04-01T00:01:12.672599",
+  "age": 78,
+  "num_previous_admissions": 0,
+  "length_of_stay": 4,
+  "num_diagnoses": 2,
+  "num_medications": 6,
+  "num_procedures": 1,
+  "emergency_admission": 1,
+  "diabetes": 0,
+  "hypertension": 1,
+  "heart_disease": 0,
+  "kidney_disease": 0,
+  "copd": 1,
+  "medication_adherence_score": 54,
+  "social_support_score": 100,
+  "distance_from_hospital_km": 53.86084530064295,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H003",
+  "department": "Orthopedics",
+  "probability": 0.2272528883441982,
+  "risk_level": "LOW",
+  "confidence": 0.7727471116558018,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Implement medication adherence monitoring program",
+    "Arrange telehealth follow-ups to reduce travel burden"
+  ],
+  "prediction_timestamp": "2026-04-01T00:01:12.677125",
+  "processing_timestamp": "2026-04-01T00:01:12.677125",
+  "status": "success"
+}

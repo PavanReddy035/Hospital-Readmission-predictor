@@ -1,0 +1,38 @@
+{
+  "patient_id": "P253558",
+  "admission_timestamp": "2026-04-01T00:03:05.399557",
+  "age": 69,
+  "num_previous_admissions": 3,
+  "length_of_stay": 4,
+  "num_diagnoses": 3,
+  "num_medications": 11,
+  "num_procedures": 1,
+  "emergency_admission": 1,
+  "diabetes": 0,
+  "hypertension": 0,
+  "heart_disease": 1,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 77,
+  "social_support_score": 81,
+  "distance_from_hospital_km": 11.576416054694388,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H004",
+  "department": "Neurology",
+  "probability": 0.23650206961821715,
+  "risk_level": "LOW",
+  "confidence": 0.7634979303817828,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:03:05.403145",
+  "processing_timestamp": "2026-04-01T00:03:05.403145",
+  "status": "success"
+}

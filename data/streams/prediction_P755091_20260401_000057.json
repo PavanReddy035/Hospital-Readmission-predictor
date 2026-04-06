@@ -1,0 +1,39 @@
+{
+  "patient_id": "P755091",
+  "admission_timestamp": "2026-04-01T00:00:57.176709",
+  "age": 64,
+  "num_previous_admissions": 1,
+  "length_of_stay": 9,
+  "num_diagnoses": 4,
+  "num_medications": 13,
+  "num_procedures": 0,
+  "emergency_admission": 0,
+  "diabetes": 1,
+  "hypertension": 0,
+  "heart_disease": 1,
+  "kidney_disease": 0,
+  "copd": 0,
+  "medication_adherence_score": 85,
+  "social_support_score": 70,
+  "distance_from_hospital_km": 14.045714585099926,
+  "discharge_plan_complete": 1,
+  "hospital_id": "H003",
+  "department": "Orthopedics",
+  "probability": 0.17736600208695041,
+  "risk_level": "LOW",
+  "confidence": 0.8226339979130496,
+  "top_risk_factors": [
+    "medication_adherence_score",
+    "distance_from_hospital_km",
+    "social_support_score",
+    "length_of_stay",
+    "age"
+  ],
+  "recommendations": [
+    "Schedule diabetes management consultation",
+    "Cardiac rehabilitation program enrollment recommended"
+  ],
+  "prediction_timestamp": "2026-04-01T00:00:57.181207",
+  "processing_timestamp": "2026-04-01T00:00:57.181207",
+  "status": "success"
+}
